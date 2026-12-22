@@ -6,7 +6,7 @@ A small prototype that reads a CSV, **flags data quality issues and explains the
 
 All data in this repo is **synthetic**. No real employer or personal data is used.
 
-![App screenshot](docs/screenshot.png)
+![App screenshot](docs/Screenshot.png)
 
 ## The problem
 
